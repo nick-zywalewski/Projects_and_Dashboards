@@ -1,0 +1,11 @@
+pandas
+numpy
+pyarrow
+requests
+pyyaml
+python-dotenv
+scikit-learn
+lightgbm
+statsmodels
+matplotlib
+ipykernel

@@ -1,0 +1,17 @@
+project_name: financial-forecast-analyst
+
+tickers: [WMT, TGT, COST, HD, LOW, TJX, ROST, DG, BBY, KR]
+
+fred_series:
+  retail_sales: RSXFS
+  unemployment: UNRATE
+  cpi: CPIAUCSL
+  consumer_sentiment: UMCSENT
+  real_pce: PCEC96
+  fed_funds: FEDFUNDS
+
+start_date: "2010-01-01"
+forecast_horizon_quarters: 4
+backtest_splits: 8
+
+llm_model: gpt-4o-mini

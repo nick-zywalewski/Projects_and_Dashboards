@@ -1,0 +1,5 @@
+openai
+chromadb
+streamlit
+# Optional, heavy (installs PyTorch). Only if we add the Chronos model:
+# chronos-forecasting
