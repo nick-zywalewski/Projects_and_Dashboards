@@ -1,1 +1,1 @@
-placeholder README file
+This project is a work in progress. It will be able to forecast quarterly revenue for ~10 public retail companies using FRED macro data and SEC EDGAR data, then adds a single LLM agent with tools (forecast, filing search, macro lookup) that explains the forecasts with citations.
