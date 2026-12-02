@@ -1,6 +1,6 @@
 .venv/
 .env
-data/
+/data/
 _private/
 __pycache__/
 *.pyc
